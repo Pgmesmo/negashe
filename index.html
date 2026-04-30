@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Loja de Tênis</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>Negashe</h1>
+  <nav>
+    <button onclick="mostrarPagina('home')">Início</button>
+    <button onclick="mostrarPagina('produtos')">Produtos</button>
+    <button onclick="mostrarPagina('carrinho')">
+      Carrinho (<span id="contador">0</span>)
+    </button>
+  </nav>
+</header>
+
+<main>
+
+<section id="home" class="pagina ativa">
+  <div class="banner">Performance Máxima nas Quadras</div>
+</section>
+
+<section id="produtos" class="pagina">
+  <h2>Produtos</h2>
+  <div class="container-produtos" id="produtosContainer"></div>
+</section>
+
+<section id="carrinho" class="pagina">
+  <h2>Carrinho</h2>
+  <ul id="listaCarrinho"></ul>
+  <p id="total"></p>
+  <button onclick="irParaPagamento()">Finalizar Compra</button>
+</section>
+
+<section id="pagamento" class="pagina">
+  <h2>Pagamento via Pix</h2>
+  <p>Chave Pix: 123.456.789-00</p>
+  <button onclick="confirmarPagamento()">Confirmar</button>
+</section>
+
+<section id="conclusao" class="pagina">
+  <h2>Compra concluída!</h2>
+</section>
+
+</main>
+
+<!-- MODAL -->
+<div id="modal" class="modal">
+  <div class="modal-conteudo">
+    <span class="fechar" onclick="fecharModal()">×</span>
+    <img id="modalImg">
+    <h2 id="modalTitulo"></h2>
+    <p id="modalDescricao"></p>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
